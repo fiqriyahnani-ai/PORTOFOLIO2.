@@ -1,0 +1,664 @@
+
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nani Fikriyah | Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="loader"></div>
+    <p>NANI PORTFOLIO</p>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot"></div>
+<div class="cursor-outline"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            NANI<span>.</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+                    <button id="themeToggle" class="theme-toggle"
+                        aria-label="Ganti tema">
+                        <i class="bi bi-moon-stars-fill"></i>
+                    </button>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HOME / HERO -->
+<section id="home" class="hero-section">
+
+    <div class="animated-blob blob-one"></div>
+    <div class="animated-blob blob-two"></div>
+
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-7 hero-content" data-aos="fade-right">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Available for Learning & Collaboration
+                </div>
+
+                <p class="hero-intro">HELLO, I'M</p>
+
+                <h1>
+                    Nani <span>Fikriyah</span>
+                </h1>
+
+                <h2>
+                    I'm a <span id="typing"></span>
+                </h2>
+
+                <p class="hero-description">
+                    Mahasiswa Sistem Informasi yang memiliki
+                    ketertarikan pada teknologi, desain kreatif,
+                    dan pengembangan website modern.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary-custom">
+                        Explore Portfolio
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary-custom">
+                        Let's Talk
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/nan22_10?avpt=ZnJtcGJtMjkzanY0">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="https://github.com/fiqriyahnani-ai" target="_blank">
+                        <i class="bi bi-github"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 text-center mt-5 mt-lg-0"
+                data-aos="zoom-in" data-aos-delay="200">
+
+                <div class="hero-visual">
+
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="profile-card">
+
+                        <div class="profile-image">
+                            <img src="images/profile.jpeg"
+                                alt="Foto profil Nani"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="profile-placeholder">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-badge badge-code">
+                        <i class="bi bi-code-slash"></i>
+                        Creative Coding
+                    </div>
+
+                    <div class="floating-badge badge-star">
+                        <i class="bi bi-stars"></i>
+                        Keep Learning
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+        <span>SCROLL DOWN</span>
+        <i class="bi bi-arrow-down"></i>
+    </a>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+            <span>INTRODUCTION</span>
+            <h2>About <span>Me</span></h2>
+            <p>Get to know me better.</p>
+        </div>
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5" data-aos="fade-right">
+
+                <div class="about-visual">
+                     <img src="images/nn.jpeg"
+                     alt="Foto Nani Fikriyah"
+                     class="about-photo">
+                      <div class="about-decoration"> 
+                        <i class="bi bi-stars"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+
+                <h3>Learning, Creating & Growing.</h3>
+
+                <p>
+                    Halo! Saya Nani Fikriyah, mahasiswa Program Studi
+                    Sistem Informasi yang memiliki ketertarikan
+                    terhadap dunia teknologi dan digital.
+                </p>
+
+                <p>
+                    Saya senang mempelajari hal baru, mengembangkan
+                    kreativitas, dan mencoba membuat berbagai proyek
+                    website serta aplikasi sederhana.
+                </p>
+
+                <div class="about-details">
+
+                    <div>
+                        <i class="bi bi-person"></i>
+                        <span>Nani Fikriyah</span>
+                    </div>
+
+                    <div>
+                        <i class="bi bi-mortarboard"></i>
+                        <span>Information Systems Student</span>
+                    </div>
+
+                    <div>
+                        <i class="bi bi-code-slash"></i>
+                        <span>Web Development Enthusiast</span>
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="btn btn-primary-custom mt-4">
+                    Get In Touch <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+<section class="statistics-section">
+
+    <div class="container">
+
+        <div class="row g-4 text-center">
+
+            <div class="col-6 col-lg-3" data-aos="zoom-in">
+                <div class="stat-card">
+                    <h2 class="counter" data-target="5">0</h2>
+                    <p>Projects</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-card">
+                    <h2 class="counter" data-target="4">0</h2>
+                    <p>Technologies</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-card">
+                    <h2 class="counter" data-target="10">0</h2>
+                    <p>Learning Topics</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-card">
+                    <h2 class="counter" data-target="100">0</h2>
+                    <p>Learning Spirit %</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+            <span>WHAT I CAN DO</span>
+            <h2>My <span>Skills</span></h2>
+            <p>Technologies I am currently learning.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6" data-aos="fade-up">
+                <div class="skill-card">
+
+                    <div class="skill-info">
+                        <h5><i class="bi bi-filetype-html"></i> HTML</h5>
+                        <span>80%</span>
+                    </div>
+
+                    <div class="skill-progress">
+                        <div class="skill-bar" data-progress="80"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-card">
+
+                    <div class="skill-info">
+                        <h5><i class="bi bi-filetype-css"></i> CSS</h5>
+                        <span>75%</span>
+                    </div>
+
+                    <div class="skill-progress">
+                        <div class="skill-bar" data-progress="75"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-up">
+                <div class="skill-card">
+
+                    <div class="skill-info">
+                        <h5><i class="bi bi-filetype-js"></i> JavaScript</h5>
+                        <span>65%</span>
+                    </div>
+
+                    <div class="skill-progress">
+                        <div class="skill-bar" data-progress="65"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-card">
+
+                    <div class="skill-info">
+                        <h5><i class="bi bi-bootstrap"></i> Bootstrap</h5>
+                        <span>50%</span>
+                    </div>
+
+                    <div class="skill-progress">
+                        <div class="skill-bar" data-progress="50"></div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section-padding projects-section">
+
+    <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+            <span>MY CREATIONS</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p>Beberapa proyek yang saya buat selama proses belajar.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- 1. BOOKSPACE -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="project-card">
+                    <div class="project-preview preview-one">
+                        <i class="bi bi-book-half"></i>
+                        <span>01</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">WEB DEVELOPMENT</span>
+                        <h4>BookSpace</h4>
+                        <p>Website katalog buku digital dengan desain modern dan responsif.</p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://fiqriyahnani-ai.github.io/bookspace/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Lihat Proyek <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. KOPI SENJA -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-card">
+                    <div class="project-preview preview-two">
+                        <i class="bi bi-cup-hot"></i>
+                        <span>02</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">WEBSITE DESIGN</span>
+                        <h4>Kopi Senja</h4>
+                        <p>Website coffee shop dengan tampilan elegan dan informasi produk.</p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                        <a href="https://fiqriyahnani-ai.github.io/-KOPI-SENJA-TEMAN-NGOPI-/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Lihat Proyek <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. STUDYTRACK -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-card">
+                    <div class="project-preview preview-three">
+                        <i class="bi bi-calendar-check"></i>
+                        <span>03</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">WEB DEVELOPMENT</span>
+                        <h4>StudyTrack</h4>
+                        <p>website manajemen tugas untuk mengatur kegiatan belajar.</p>
+
+                        <div class="project-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                        </div>
+
+                        <a href="https://fiqriyahnani-ai.github.io/StudyTrack/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Lihat Proyek <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. MONEYTRACK -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="project-card">
+                    <div class="project-preview preview-one">
+                        <i class="bi bi-wallet2"></i>
+                        <span>04</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">FINANCE WEBSITE</span>
+                        <h4>MoneyTrack</h4>
+                        <p>Website pencatatan keuangan untuk mengelola pemasukan dan pengeluaran.</p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://fiqriyahnani-ai.github.io/MoneyTrack/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Lihat Proyek <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. TO-DO LIST -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-card">
+                    <div class="project-preview preview-two">
+                        <i class="bi bi-list-check"></i>
+                        <span>05</span>
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-category">PRODUCTIVITY WEBSITE</span>
+                        <h4>To-Do List</h4>
+                        <p>Website untuk mencatat, mengatur, dan memantau kegiatan harian.</p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://fiqriyahnani-ai.github.io/To-Do-List/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="project-link">
+                            Lihat Proyek <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading" data-aos="fade-up">
+            <span>LET'S CONNECT</span>
+            <h2>Contact <span>Me</span></h2>
+            <p>Let's create something meaningful together.</p>
+        </div>
+
+        <div class="contact-wrapper" data-aos="zoom-in">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+
+                    <h3>Have a project in mind?</h3>
+
+                    <p>
+                        Jangan ragu untuk menghubungi saya.
+                        Saya terbuka untuk berdiskusi dan
+                        belajar bersama.
+                    </p>
+
+                    <div class="contact-item">
+                        <i class="bi bi-envelope"></i>
+                        <span>Email: fiqriyahnani@email.com</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="bi bi-instagram"></i>
+                        <span>Instagram: nan22_10</span>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-7">
+
+                    <form id="contactForm">
+
+                        <input type="text" id="name"
+                            class="form-control"
+                            placeholder="Nama lengkap" required>
+
+                        <input type="email" id="email"
+                            class="form-control"
+                            placeholder="Alamat email" required>
+
+                        <textarea id="message"
+                            class="form-control"
+                            rows="5"
+                            placeholder="Tulis pesan kamu..."
+                            required></textarea>
+
+                        <button type="submit" class="btn btn-primary-custom">
+                            Send Message <i class="bi bi-send"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container text-center">
+
+        <a href="#home" class="footer-logo">NANI<span>.</span></a>
+
+        <p>Designed with creativity & passion.</p>
+
+        <div class="footer-social">
+            <a href="https://www.instagram.com/nan22_10?avpt=ZnJtcGJtMjkzanY0"><i class="bi bi-instagram"></i></a>
+            <a href="https://github.com/fiqriyahnani-ai"><i class="bi bi-github"></i></a>
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © <span id="year"></span> Nani Fikriyah. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+<button id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- TYPED JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- CUSTOM JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
